@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+}
+
+header {
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #ccc;
+}
+
+/* MENU */
+nav ul {
+    display: flex;
+    justify-content: center; /* CENTRALIZA */
+    list-style: none;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 15px;
+    border: 1px solid #fff;
+    transition: 0.3s;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+nav ul li a:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+/* SEÇÕES */
+section {
+    padding: 60px 20px;
+    border-top: 1px solid #333;
+}
+
+section h2 {
+    margin-bottom: 20px;
+}
+
+section p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.5;
+}
+
+/* RODAPÉ */
+footer {
+    padding: 20px;
+    border-top: 1px solid #333;
+    color: #aaa;
+}
+
+/* SCROLL SUAVE */
+html {
+    scroll-behavior: smooth;
+}
